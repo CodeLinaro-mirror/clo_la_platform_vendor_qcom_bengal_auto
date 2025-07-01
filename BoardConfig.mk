@@ -4,5 +4,7 @@ KERNEL_MODULES_OUT := out/target/product/bengal_auto/$(KERNEL_MODULES_INSTALL)/l
 
 include device/qcom/bengal_2w/BoardConfig.mk
 
+override TARGET_BOARD_SUFFIX := _auto
+
 TARGET_ARCH := arm64
 TARGET_2ND_ARCH := arm

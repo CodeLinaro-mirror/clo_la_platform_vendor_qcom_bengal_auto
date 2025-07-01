@@ -4,12 +4,11 @@ PRODUCT_DEVICE := bengal_auto
 PRODUCT_BRAND := qti
 PRODUCT_MODEL := bengal_auto for arm64
 TARGET_BOARD_SUFFIX := _auto
-#TARGET_BOARD_DERIVATIVE_SUFFIX := _v2
 DEVICE_MANIFEST_FILE := device/qcom/bengal_2w/manifest.xml
 
 # Kernel modules install path
 #KERNEL_MODULES_INSTALL := dlkm
-#KERNEL_MODULES_OUT := out/target/product/bengal_2w_v2/$(KERNEL_MODULES_INSTALL)/lib/modules
+#KERNEL_MODULES_OUT := out/target/product/bengal_auto/$(KERNEL_MODULES_INSTALL)/lib/modules
 
 # Enable I2S Feature
 PRODUCT_PROPERTY_OVERRIDES += vendor.i2s.enable=true
