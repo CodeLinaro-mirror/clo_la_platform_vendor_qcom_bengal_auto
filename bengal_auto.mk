@@ -35,5 +35,6 @@ PRODUCT_PACKAGES += \
     flash_image.xuv \
     version_info.txt
 
+ENABLE_RVC := true
 PRODUCT_PROPERTY_OVERRIDES += persist.vendor.qccdadevd_restart=false
 
