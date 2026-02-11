@@ -40,7 +40,7 @@ PRODUCT_PACKAGES += \
     version_info.txt
 
 ENABLE_RVC := true
-PRODUCT_PROPERTY_OVERRIDES += persist.vendor.qccdadevd_restart=false
+PRODUCT_PROPERTY_OVERRIDES += sys.qcc3086.qccdadevd_restart=false
 
 # Disable unsupported feature
 PRODUCT_COPY_FILES += \
